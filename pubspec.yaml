@@ -1,0 +1,32 @@
+name: smk_ble_package
+description: Flutter BLE central and peripheral APIs backed by platform Bluetooth stacks.
+version: 0.1.0
+repository: https://github.com/smkSudanagunta/smk_ble_package
+environment:
+  sdk: ^3.5.0
+  flutter: '>=3.24.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.smk.smk_ble_package
+        pluginClass: SmkBlePackagePlugin
+      ios:
+        pluginClass: SmkBlePackagePlugin
+      macos:
+        pluginClass: SmkBlePackagePlugin
+      linux:
+        pluginClass: SmkBlePackagePlugin
+      windows:
+        pluginClass: SmkBlePackagePluginCApi
+      web:
+        pluginClass: SmkBleWeb
+        fileName: src/smk_ble_web.dart

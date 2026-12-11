@@ -1,0 +1,1 @@
+../../../../ios/smk_ble_package/Sources/smk_ble_package/SmkBlePackagePlugin.swift

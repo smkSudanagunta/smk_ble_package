@@ -1,0 +1,13 @@
+name: smk_ble_package_example
+description: Example BLE scanner and connection browser.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  smk_ble_package:
+    path: ../
+flutter:
+  uses-material-design: true
